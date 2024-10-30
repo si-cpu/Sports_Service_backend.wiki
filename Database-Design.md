@@ -25,7 +25,7 @@
 |        | vman_team     | vman_team    |        | VARCHAR(150) | Y          |                | 남자 배구 팀명                  |
 |        | vwo_team      | vwo_team     |        | VARCHAR(150) | Y          |                | 여자 배구 팀명                  |
 
-## Board Table
+### Board Table
 
 | Key    | Logical      | Physical    | Domain | Type         | Allow Null | Default Value  | Comment                            |
 |--------|--------------|-------------|--------|--------------|------------|----------------|------------------------------------|
