@@ -6,17 +6,13 @@
 - [API 문서](API-Documentation)
 - [데이터베이스 설계](Database-Design)
 - [배포 가이드](Deployment-Guide)
+- [외부 서비스 연동](External-Services)
 
 
 
 
 
-# 외부 서비스 연동 (External-Services)
 
-## 카카오 로그인
-1. 카카오 개발자 센터 설정
-2. OAuth 설정
-3. 콜백 URL 설정
 
 # 트러블슈팅 (Troubleshooting)
 
