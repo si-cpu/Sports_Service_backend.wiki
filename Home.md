@@ -7,17 +7,4 @@
 - [데이터베이스 설계](Database-Design)
 - [배포 가이드](Deployment-Guide)
 - [외부 서비스 연동](External-Services)
-
-
-
-
-
-
-
-# 트러블슈팅 (Troubleshooting)
-
-## 자주 발생하는 문제
-### 1. 데이터베이스 연결 오류
-- 증상: ...
-- 원인: ...
-- 해결방법: ...
+- [트러블슈팅](Troubleshooting)
