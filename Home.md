@@ -7,13 +7,6 @@
 - [데이터베이스 설계](Database-Design)
 - [배포 가이드](Deployment-Guide)
 
-
-
-# API 문서 (API-Documentation)
-
-
-[다른 API 엔드포인트들...]
-
 # 데이터베이스 설계 (Database-Design)
 
 ## ERD
