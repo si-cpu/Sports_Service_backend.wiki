@@ -12,7 +12,5 @@
 - 상수: UPPER_SNAKE_CASE
 
 ### Git 브랜치 전략
-- main: 제품 출시 브랜치
-- develop: 개발 브랜치
-- feature/*: 기능 개발 브랜치
-- hotfix/*: 긴급 수정 브랜치
+- main: 제품 브랜치
+- feature: 제품 기능 브랜치
